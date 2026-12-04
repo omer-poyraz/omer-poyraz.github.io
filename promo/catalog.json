@@ -1,0 +1,265 @@
+{
+ "version": 1,
+ "updated": "2026-12-04",
+ "note": "Kur'an ve Muhasip ASLA eklenmez. active=false: Play'de yayinda degil.",
+ "apps": [
+  {
+   "package": "com.poyrazyazilim.tangloop",
+   "names": {
+    "en": "Tangloop: Untangle Lines",
+    "tr": "Tangloop: Untangle Lines"
+   },
+   "slogans": {
+    "en": "Untangle the lines, relax your mind",
+    "tr": "Çizgileri çöz, zihnini dinlendir"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/tangloop.png",
+   "category": "puzzle",
+   "kind": "game",
+   "active": true
+  },
+  {
+   "package": "com.poyrazyazilim.puzzlix",
+   "names": {
+    "en": "Puzzlix: Photo Puzzle",
+    "tr": "Puzzlix - Bulmaca Oyunu"
+   },
+   "slogans": {
+    "en": "Relaxing jigsaw puzzles from beautiful photos",
+    "tr": "Güzel fotoğraflardan rahatlatıcı yapbozlar"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/puzzlix.png",
+   "category": "puzzle",
+   "kind": "game",
+   "active": true
+  },
+  {
+   "package": "com.poyrazyazilim.arrowout",
+   "names": {
+    "en": "Arrow Out: Tap Away 3D Puzzle",
+    "tr": "Arrow Out: Tap Away 3D Puzzle"
+   },
+   "slogans": {
+    "en": "Tap the arrows and clear the board",
+    "tr": "Oklara dokun, tahtayı temizle"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/arrow-out.png",
+   "category": "puzzle",
+   "kind": "game",
+   "active": true
+  },
+  {
+   "package": "com.poyrazyazilim.tinkerspin",
+   "names": {
+    "en": "Tinkerspin: Screw Puzzle 3D",
+    "tr": "Tinkerspin: 3D Vida Sökme"
+   },
+   "slogans": {
+    "en": "Unscrew it all in satisfying 3D puzzles",
+    "tr": "Tatmin edici 3D bulmacalarda tüm vidaları sök"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/tinkerspin.png",
+   "category": "puzzle",
+   "kind": "game",
+   "active": true
+  },
+  {
+   "package": "com.poyrazyazilim.colorblock",
+   "names": {
+    "en": "Color Escape: Block Match",
+    "tr": "Color Escape: Block Match"
+   },
+   "slogans": {
+    "en": "Slide the blocks out through matching doors",
+    "tr": "Blokları eşleşen kapılardan dışarı kaydır"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/color-escape.png",
+   "category": "puzzle",
+   "kind": "game",
+   "active": true
+  },
+  {
+   "package": "com.poyrazyazilim.colorringstack",
+   "names": {
+    "en": "Color Ring Stack: Sort Puzzle",
+    "tr": "Color Ring Stack: Halka Sırala"
+   },
+   "slogans": {
+    "en": "Sort the colorful rings, stack by stack",
+    "tr": "Renkli halkaları sırala, kule kule diz"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/color-ring-stack.png",
+   "category": "puzzle",
+   "kind": "game",
+   "active": true
+  },
+  {
+   "package": "com.poyrazyazilim.blockgrid",
+   "names": {
+    "en": "BlockGrid: Puzzle Combo",
+    "tr": "BlockGrid: Puzzle Combo"
+   },
+   "slogans": {
+    "en": "Drop blocks, clear lines, chain combos",
+    "tr": "Blokları yerleştir, satırları temizle, kombo yap"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/blockgrid.png",
+   "category": "puzzle",
+   "kind": "game",
+   "active": true
+  },
+  {
+   "package": "com.poyrazyazilim.parkrush",
+   "names": {
+    "en": "ParkRush: Car Parking Jam",
+    "tr": "ParkRush: Otopark Bulmacası"
+   },
+   "slogans": {
+    "en": "Free every car from the parking jam",
+    "tr": "Her arabayı otopark sıkışıklığından kurtar"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/parkrush.png",
+   "category": "puzzle",
+   "kind": "game",
+   "active": true
+  },
+  {
+   "package": "com.poyrazyazilim.holeopolis",
+   "names": {
+    "en": "Holeopolis: Swallow the City",
+    "tr": "Holeopolis: Şehri Yut"
+   },
+   "slogans": {
+    "en": "Grow your hole and swallow the whole city",
+    "tr": "Deliğini büyüt, koca şehri yut"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/holeopolis.png",
+   "category": "arcade",
+   "kind": "game",
+   "active": true
+  },
+  {
+   "package": "com.poyrazyazilim.kinfield",
+   "names": {
+    "en": "Kinfield: Life Tycoon",
+    "tr": "Kinfield: Yaşam Patronu"
+   },
+   "slogans": {
+    "en": "Grow your valley and fill big orders",
+    "tr": "Vadini büyüt, büyük siparişleri tamamla"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/kinfield.png",
+   "category": "sim",
+   "kind": "game",
+   "active": true
+  },
+  {
+   "package": "com.poyrazyazilim.sharkbound",
+   "names": {
+    "en": "Sharkbound: Ocean Survival",
+    "tr": "Sharkbound: Ocean Survival"
+   },
+   "slogans": {
+    "en": "Hunt, grow and rule the ocean",
+    "tr": "Avlan, büyü, okyanusa hükmet"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/sharkbound.png",
+   "category": "action",
+   "kind": "game",
+   "active": true
+  },
+  {
+   "package": "com.poyrazyazilim.cardrush",
+   "names": {
+    "en": "Card Rush: Crazy Eights Cards",
+    "tr": "Card Rush: Crazy Eights Cards"
+   },
+   "slogans": {
+    "en": "Fast card duels against smart bots",
+    "tr": "Akıllı botlara karşı hızlı kart düelloları"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/card-rush.png",
+   "category": "card",
+   "kind": "game",
+   "active": true
+  },
+  {
+   "package": "com.poyrazyazilim.okey101",
+   "names": {
+    "en": "101 Arena",
+    "tr": "101 Arena"
+   },
+   "slogans": {
+    "en": "Classic 101 Okey, anytime, anywhere",
+    "tr": "Klasik 101 Okey, her an her yerde"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/101-arena.png",
+   "category": "card",
+   "kind": "game",
+   "active": true
+  },
+  {
+   "package": "com.poyrazyazilim.cueempire",
+   "names": {
+    "en": "Cue Empire: Billiards 8 Ball",
+    "tr": "Cue Empire: Billiards 8 Ball"
+   },
+   "slogans": {
+    "en": "Build your billiards empire, one rack at a time",
+    "tr": "Bilardo imparatorluğunu kur"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/cue-empire.png",
+   "category": "sports",
+   "kind": "game",
+   "active": true
+  },
+  {
+   "package": "com.poyraz.afterzero",
+   "names": {
+    "en": "AfterZero: Zombie Frontier",
+    "tr": "AfterZero: Zombie Frontier"
+   },
+   "slogans": {
+    "en": "Survive the zombie frontier",
+    "tr": "Zombi sınırında hayatta kal"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/afterzero.png",
+   "category": "action",
+   "kind": "game",
+   "active": false
+  },
+  {
+   "package": "com.poyrazyazilim.snipersyndicate",
+   "names": {
+    "en": "Sniper Syndicate",
+    "tr": "Sniper Syndicate"
+   },
+   "slogans": {
+    "en": "Take the shot. Break the syndicate.",
+    "tr": "Nişan al, sendikayı çökert"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/sniper-syndicate.png",
+   "category": "action",
+   "kind": "game",
+   "active": false
+  },
+  {
+   "package": "com.omerpoyraz.ehliyet",
+   "names": {
+    "en": "Ehliyet Sınavı",
+    "tr": "Ehliyet Sınavı"
+   },
+   "slogans": {
+    "en": "Pass your driving test",
+    "tr": "Ehliyet sınavına hazırlan"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/ehliyet.png",
+   "category": "quiz",
+   "kind": "app",
+   "active": false,
+   "locales": [
+    "tr"
+   ]
+  }
+ ]
+}
