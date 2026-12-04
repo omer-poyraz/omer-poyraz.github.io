@@ -260,6 +260,21 @@
    "locales": [
     "tr"
    ]
+  },
+  {
+   "package": "com.poyrazyazilim.ricochord",
+   "names": {
+    "en": "Ricochord: Bounce Combo Music",
+    "tr": "Ricochord: Sekme Kombo Müzik"
+   },
+   "slogans": {
+    "en": "Every bounce plays a note",
+    "tr": "Her sekme bir nota"
+   },
+   "icon": "https://omer-poyraz.github.io/promo/icons/ricochord.png",
+   "category": "arcade",
+   "kind": "game",
+   "active": false
   }
  ]
 }
