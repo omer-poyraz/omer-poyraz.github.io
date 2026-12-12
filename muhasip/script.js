@@ -18,3 +18,15 @@ if(ep){fetch(ep,{method:'POST',headers:{'Content-Type':'application/json'},body:
 else mail();
 });
 })();
+(function(){
+document.documentElement.classList.add('js');
+var h=document.querySelector('header');
+addEventListener('scroll',function(){h&&h.classList.toggle('sc',scrollY>8)},{passive:true});
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08}):null;
+document.querySelectorAll('main > section:not(.hero):not(.stats), .card, .flow li, .shot, details').forEach(function(el){
+if(!io){return}if(!el.classList.contains('rv'))el.classList.add('rv');io.observe(el)});
+var tabs=document.querySelectorAll('.tabs [role=tab]');
+tabs.forEach(function(t){t.addEventListener('click',function(){
+tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on});});
+t.addEventListener('keydown',function(e){var i=[].indexOf.call(tabs,t);if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();n.click()}});});
+})();
