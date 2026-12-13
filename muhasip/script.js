@@ -11,7 +11,7 @@ var m=document.getElementById('form-msg');
 var ep=f.getAttribute('data-endpoint');
 function mail(){
 var b=['Ad Soyad: '+d.ad,'Büro: '+d.buro,'Telefon: '+d.telefon,'E-posta: '+d.eposta,'Paket: '+(d.paket||'-'),'Mükellef sayısı: '+d.mukellef].join('\n');
-location.href='mailto:merhaba@muhasip.app?subject='+encodeURIComponent('Muhasip teklif talebi')+'&body='+encodeURIComponent(b);
+location.href='mailto:omerr.poyrazz@gmail.com?subject='+encodeURIComponent('Muhasip teklif talebi')+'&body='+encodeURIComponent(b);
 m.textContent='E-posta uygulamanız açılıyor; göndermeyi unutmayın.';}
 if(ep){fetch(ep,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
 .then(function(r){if(!r.ok)throw 0;m.textContent='Teşekkürler, en kısa sürede dönüş yapacağız.';f.reset()}).catch(mail);}
