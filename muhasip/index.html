@@ -3,7 +3,7 @@
 <meta name="description" content="Mali müşavir ve muhasebe büroları için: telefonla fiş çekme, toplu fotokopiden çoklu fiş ayırma, yapay zekâ ile okuma, KKEG kural motoru, mükerrer fiş engeli, büroya özel hesap planı ve Zirve/Logo/Luca/Mikro aktarımı.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website"><meta property="og:title" content="Muhasip: fişten yevmiyeye"><meta property="og:description" content="Yapay zekâ hazırlar, kurallar denetler, siz onaylarsınız. SMMM ve muhasebe büroları için."><meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#0b2545">
+<meta name="theme-color" content="#0b2545"><meta name="muhasip-app" content="https://app.muhasip.app">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="styles.css">
@@ -12,14 +12,14 @@
 </head><body>
 <a class="skip" href="#ana">İçeriğe geç</a>
 <header><div class="w nav"><a href="#" aria-label="Muhasip ana sayfa"><img src="logo.svg" alt="Muhasip" width="160" height="40"></a>
-<nav aria-label="Ana menü"><a href="#video">Video</a><a href="#nasil">Nasıl çalışır</a><a href="#ozellikler">Özellikler</a><a href="#kkeg">KKEG kuralları</a><a href="#paketler">Paketler</a><a href="#sss">SSS</a><a class="btn sm" href="#iletisim">Teklif alın</a></nav></div></header>
+<nav aria-label="Ana menü"><a href="#video">Video</a><a href="#nasil">Nasıl çalışır</a><a href="#ozellikler">Özellikler</a><a href="#kkeg">KKEG kuralları</a><a href="#paketler">Paketler</a><a href="araclar/">Araçlar</a><a href="rehber/">Rehber</a><a href="#sss">SSS</a><a class="btn sm" data-app="/kayit" href="#iletisim">14 gün ücretsiz dene</a></nav></div></header>
 <main id="ana">
 
 <section class="hero"><div class="w hg"><div>
 <p class="eyebrow">Mali müşavir ve muhasebe büroları için</p>
 <h1>Fişi çekin, gerisini Muhasip hazırlasın.</h1>
 <p class="lead">Telefonla tek fiş ya da toplu fotokopi çekin. Yapay zekâ her fişi ayırıp okur, kanunen kabul edilmeyen giderleri ve mükerrer fişleri yakalar, kaydı büronuzun hesap planıyla hazırlar. Siz kontrol edip onaylarsınız; Zirve, Logo, Luca veya Mikro'ya aktarırsınız.</p>
-<div class="cta"><a class="btn" href="#iletisim">Teklif alın</a><a class="btn o" href="#iletisim" data-paket="Demo">Demo isteyin</a></div>
+<div class="cta"><a class="btn" data-app="/kayit" href="#iletisim">14 gün ücretsiz dene</a><a class="btn o" data-app="/demo" href="#iletisim" data-paket="Demo">Demoyu tek tıkla aç</a></div><p class="note">Kredi kartı gerekmez. Demo, örnek verili geçici bir hesaptır.</p>
 <ul class="checks"><li>Otomatik onay yok, son söz müşavirde</li><li>Mobil ve web panelde aynı onay akışı</li><li>Büronuza ve mükellefinize özel hesap planı</li></ul></div>
 <figure class="phone"><picture><source srcset="img/fis-cek.webp" type="image/webp"><img src="img/fis-cek.jpg" width="480" height="982" alt="Muhasip mobil uygulaması Fiş çek ekranı: mükellef ve dönem seçimi, alış/satış, belge türü, kamera, belge tarayıcı ve galeriden yükleme"></picture></figure>
 </div></section>
@@ -104,17 +104,18 @@
 <section id="daha"><div class="w"><h2 class="c">Büronun geri kalan işleri de burada</h2>
 <p class="lead c">İhtiyaç duyduğunuz modülleri açarak kullanırsınız; yalnız aktarım yapan büro da, defteri Muhasip'te tutan büro da aynı paneli kullanır.</p>
 <div class="grid g3">
-<div class="card"><h3>Beyanname takvimi</h3><p>KDV, muhtasar ve prim hizmet, Ba-Bs, geçici vergi, damga, yıllık beyanlar için mükellef bazında takvim; tahakkuk yükleme, mükellefe bildirim, "ödedim" ve dekont.</p></div>
-<div class="card"><h3>KDV, mizan, Ba-Bs</h3><p>KDV ön hesap ve devreden, mizan önizleme, Ba-Bs ön hesap ve form Excel'i; e-Beyanname'ye yüklenecek XML taslağı.</p></div>
+<div class="card"><h3>Beyanname takvimi</h3><p>KDV, muhtasar ve prim hizmet, geçici vergi (basit usul hariç), damga, yıllık beyanlar. Mükellef ekleyince ya da ay değişince beyanname işleri kendiliğinden açılır; tahakkuk yükleme, mükellefe bildirim, "ödedim" ve dekont.</p></div>
+<div class="card"><h3>Yıl rehberi</h3><p>Bir müşavirin 12 aylık işi tek ekranda: beyannameler, MTV ve emlak vergisi, GV/KV taksitleri, bordro, mizan, evrak toplama, yıl sonu envanter, asgari ücret ve yeniden değerleme güncellemeleri. Her iş ilgili ekrana götürür; bitirince işaretlersiniz.</p></div>
+<div class="card"><h3>KDV, mizan, GİB mutabakatı</h3><p>Tüm mükelleflerin KDV taslağı tek listede, KDV ön hesap ve devreden, mizan önizleme, GİB e-fatura listesiyle mutabakat; e-Beyanname'ye yüklenecek XML taslağı.</p></div>
 <div class="card"><h3>Görevler ve ekip</h3><p>Aylık kapanış kontrol listeleri, "onay bekleyen evrak" gibi sistem görevleri, kişi bazında iş takibi.</p></div>
 <div class="card"><h3>Bordro</h3><p>Brütten nete, netten brüte; SGK, kümülatif gelir vergisi, asgari ücret istisnası, kıdem ve ihbar hesabı, bordro pusulası.</p></div>
 <div class="card"><h3>Banka ve e-posta</h3><p>Ekstre yükleme ve onaylı belgelerle otomatik eşleştirme; mükellefe özel e-posta adresiyle evrak toplama.</p></div>
 <div class="card"><h3>Mükellef ön muhasebesi</h3><p>Cari, ürün ve stok, teklif-sipariş-irsaliye-fatura, tahsilat/ödeme, kasa-banka, çek/senet; hareketler büroya onaylı veri olarak gelir.</p></div>
 <div class="card"><h3>Tam defter ve dönem sonu</h3><p>Yevmiye, kebir, mizan; KDV mahsubu, amortisman, kur değerlemesi, kapanış; mali tablolar ve e-Defter dosyaları.</p></div>
 <div class="card"><h3>Belge talebi ve arşiv</h3><p>Mükelleften belge isteme, eksik evrak listesi, otomatik hatırlatma; Türkçe karakter duyarsız arşiv araması ve toplu indirme.</p></div>
-<div class="card"><h3>Ücret takibi ve güvenlik</h3><p>Müşavirlik ücreti planı, gecikme takibi, ödeme linki; iki adımlı doğrulama, rol bazlı yetki, işlem kaydı.</p></div>
+<div class="card"><h3>Ücret, tahsilat ve karlılık</h3><p>Aylık ücret faturaları otomatik oluşur; toplu ücret planı, toplu zam, toplu tahsilat, gecikme takibi, mükellef bazında karlılık; iki adımlı doğrulama, iki adımlı doğrulama, rol bazlı yetki, işlem kaydı.</p></div>
 </div>
-<p class="cap c">Mevzuata ve program formatlarına bağlı bazı çıktılar (e-Beyanname XML, e-Defter, program aktarım şablonları) gerçek kullanımla teyit aşamasındadır. WhatsApp ve e-Fatura entegratörü bağlantıları hazırlık aşamasındadır.</p>
+<p class="cap c">Mevzuata ve program formatlarına bağlı bazı çıktılar (e-Beyanname XML, e-Defter, program aktarım şablonları) gerçek kullanımla teyit aşamasındadır. GİB ve SGK'ya doğrudan gönderim yoktur: beyanname ve bordro dosyalarını hazırlar, resmî sistemlere sizin göndermenizi sağlarız. WhatsApp ve e-Fatura entegratörü bağlantıları hazırlık aşamasındadır.</p>
 </div></section>
 
 <section class="alt"><div class="w"><h2 class="c">Büronuzdaki herkes için</h2>
@@ -124,20 +125,28 @@
 <div class="card"><h3>Mükellef</h3><ul><li>Uygulamadan fiş ve fatura gönderir</li><li>Tahakkuk ve belge taleplerini görür</li><li>İsterse ön muhasebesini yürütür</li></ul></div>
 </div></div></section>
 
-<section id="paketler"><div class="w"><h2 class="c">Paketler</h2>
-<p class="lead c">Büronuzun büyüklüğüne ve kullanmak istediğiniz modüllere göre size özel teklif hazırlıyoruz.</p>
-<div class="grid g3 pk">
-<div class="card"><h3>Başlangıç</h3><p class="pk-for">Yeni kurulan ve küçük bürolar</p>
-<ul><li>Sınırlı sayıda mükellef</li><li>Tek kullanıcı</li><li>Telefonla fiş çekme ve toplu fotokopi ayırma</li><li>Yapay zekâ ile okuma, onay akışı</li><li>KKEG kuralları ve mükerrer fiş engeli</li><li>Yevmiye ve Excel aktarımı</li></ul>
-<a class="btn o" href="#iletisim" data-paket="Başlangıç">Teklif alın</a></div>
-<div class="card pop"><span class="tag">Önerilen</span><h3>Büro</h3><p class="pk-for">Ekiple çalışan büyüyen bürolar</p>
-<ul><li>Daha fazla mükellef</li><li>Çoklu kullanıcı, mükellef atama</li><li>Başlangıç paketindeki her şey</li><li>Büro ve mükellef hesap planı, gider kuralları yönetimi</li><li>Banka ekstresi, e-posta ile evrak</li><li>Beyanname takvimi, görevler, belge talebi, ücret takibi</li></ul>
-<a class="btn" href="#iletisim" data-paket="Büro">Teklif alın</a></div>
-<div class="card"><h3>Kurumsal</h3><p class="pk-for">Çok şubeli ve yüksek hacimli bürolar</p>
-<ul><li>Sınırsız mükellef ve kullanıcı</li><li>Büro paketindeki her şey</li><li>Tam defter, dönem sonu, mali tablolar, e-Defter dosyaları</li><li>Bordro ve mükellef ön muhasebesi</li><li>Analiz ve veri asistanı</li><li>Kurulum ve hesap planı aktarımında birebir destek</li></ul>
-<a class="btn o" href="#iletisim" data-paket="Kurumsal">İletişime geçin</a></div>
+<section id="paketler"><div class="w"><h2 class="c">Fiyatlandırma</h2>
+<p class="lead c">14 gün ücretsiz deneyin; kart bilgisi gerekmez. Fiyatlar KDV hariçtir, yıllık ödemede 2 ay bedavadır.</p>
+<div class="grid g3 pk" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr))">
+<div class="card"><h3>Ücretsiz</h3><p class="pk-for">Başlamak ve denemek için</p><p class="price">0 TL</p>
+<ul><li>5 mükellef</li><li>Fiş okuma ve onay</li><li>Yevmiye/Excel aktarımı</li></ul><a class="btn o" data-app="/kayit" href="#iletisim">Ücretsiz başla</a></div>
+<div class="card"><h3>Başlangıç</h3><p class="pk-for">Küçük bürolar</p><p class="price">490 TL<span>/ay</span></p>
+<ul><li>50 mükellef</li><li>Çoklu kullanıcı</li><li>e-Fatura toplu içe aktarım</li><li>Beyanname takibi</li></ul><a class="btn o" data-app="/kayit" href="#iletisim">14 gün dene</a></div>
+<div class="card pop"><span class="tag">Önerilen</span><h3>Büro</h3><p class="pk-for">Ekiple çalışan bürolar</p><p class="price">990 TL<span>/ay</span></p>
+<ul><li>150 mükellef</li><li>Tam defter ve dönem sonu</li><li>Bordro</li><li>GİB mutabakatı</li></ul><a class="btn" data-app="/kayit" href="#iletisim">14 gün dene</a></div>
+<div class="card"><h3>Kurumsal</h3><p class="pk-for">Çok şubeli, yüksek hacim</p><p class="price">1.990 TL<span>/ay</span></p>
+<ul><li>Sınırsız mükellef</li><li>Öncelikli destek</li><li>Birebir kurulum desteği</li></ul><a class="btn o" data-app="/kayit" href="#iletisim">14 gün dene</a></div>
 </div>
-<p class="cap c">Paket kapsamı ihtiyacınıza göre birlikte netleştirilir.</p></div></section>
+<p class="cap c">Yıllık: Başlangıç 4.900 TL, Büro 9.900 TL, Kurumsal 19.900 TL. Verileriniz her zaman sizindir: tek tıkla tüm veriyi indirebilir, istediğiniz an hesabınızı silebilirsiniz.</p></div></section>
+
+<section class="alt"><div class="w"><h2 class="c">Güvenebileceğiniz altyapı</h2><div class="grid g3 tight">
+<div class="card"><h3>Verileriniz sizin</h3><p>Tüm verinizi zip olarak indirin; günlük otomatik yedek ve tek tıkla geri yükleme.</p></div>
+<div class="card"><h3>Mevzuat izlenir, güncellik görünür</h3><p>Resmî Gazete, GİB, SGK ve TÜRMOB kaynakları her gün taranır; değişiklikler kayda geçer. Her oran ve hadde kaynak ile doğrulama tarihi görünür, eskiyen değerler uyarılır. Değerler yönetici onayı olmadan otomatik değişmez.</p></div>
+<div class="card"><h3>Şeffaf durum</h3><p>Sistem durumu sayfası ve KVKK uyumlu hesap silme.</p></div></div></div></section>
+
+<section><div class="w"><h2 class="c">Meslektaşınızı davet edin, ikiniz de kazanın</h2>
+<p class="lead c">Davetle kayıt olan SMMM ek 7 gün deneme alır; ilk ödemesini yaptığında size 30 gün ücretsiz kullanım eklenir. Davet bağlantınız uygulamada Abonelik sayfasındadır.</p>
+<p class="c"><a class="btn" data-app="/kayit" href="#iletisim">Hesap aç ve davet et</a> <a class="btn o" href="araclar/">Ücretsiz hesaplama araçları</a></p></div></section>
 
 <section id="sss" class="alt"><div class="w narrow"><h2 class="c">Sık sorulanlar</h2><div class="faq">
 <details><summary>Yapay zekâ ne kadar doğru okur?</summary><p>Çoğu fişte yüksek doğrulukla okur ancak hatasız olduğunu iddia etmiyoruz. Bu yüzden otomatik onay yoktur; her kayıt müşavir onayından geçer, şüpheli ve düşük güvenli kayıtlar uyarıyla işaretlenir.</p></details>
@@ -155,11 +164,12 @@
 <label>Büro adı<input name="buro" required autocomplete="organization"></label>
 <label>Telefon<input name="telefon" type="tel" required autocomplete="tel"></label>
 <label>E-posta<input name="eposta" type="email" required autocomplete="email"></label>
+<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
 <label>İlgilendiğiniz paket<select name="paket" id="paket"><option value="">Henüz bilmiyorum</option><option>Başlangıç</option><option>Büro</option><option>Kurumsal</option><option>Demo</option></select></label>
 <label>Mükellef sayısı<select name="mukellef" required><option value="">Seçin</option><option>1-5</option><option>6-50</option><option>51-150</option><option>150+</option></select></label>
 <button class="btn" type="submit">Gönder</button>
 <p id="form-msg" class="ok" role="status" aria-live="polite"></p>
 <p class="note">Göndererek <a href="kvkk.html">KVKK aydınlatma metnini</a> okuduğunuzu kabul edersiniz.</p></form></div></section>
 </main>
-<footer><div class="w fl"><span><b>Muhasip</b> · Mali müşavirler için evrak ve onay platformu</span><span><a href="kvkk.html">KVKK</a> · <a href="mailto:omerr.poyrazz@gmail.com">omerr.poyrazz@gmail.com</a></span></div></footer>
+<footer><div class="w fl"><span><b>Muhasip</b> · Mali müşavirler için evrak ve onay platformu</span><span><a href="araclar/">Araçlar</a> · <a href="rehber/">Rehber</a> · <a data-app="/durum" href="#">Sistem durumu</a> · <a data-app="/yasal/kullanim-kosullari" href="#">Kullanım koşulları</a> · <a href="kvkk.html">KVKK</a> · <a href="mailto:omerr.poyrazz@gmail.com">omerr.poyrazz@gmail.com</a></span></div></footer>
 <script src="script.js" defer></script></body></html>

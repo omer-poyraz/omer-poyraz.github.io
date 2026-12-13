@@ -1,1 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"><url><loc>https://omer-poyraz.github.io/muhasip/</loc><lastmod>2026-12-13</lastmod><video:video><video:thumbnail_loc>https://i.ytimg.com/vi/CgFoVzSnHHo/hqdefault.jpg</video:thumbnail_loc><video:title>Muhasip Tanıtım: Fiş Okuma, KKEG Kontrolü ve Zirve/Logo Aktarımı</video:title><video:description>Mali müşavirler için fiş okuma, KKEG kontrolü ve muhasebe programına aktarım.</video:description><video:player_loc>https://www.youtube.com/embed/CgFoVzSnHHo</video:player_loc></video:video></url><url><loc>https://omer-poyraz.github.io/muhasip/kvkk.html</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://omer-poyraz.github.io/muhasip/</loc><lastmod>2026-12-13</lastmod><priority>1.0</priority></url>
+<url><loc>https://omer-poyraz.github.io/muhasip/kvkk.html</loc><lastmod>2026-12-13</lastmod><priority>0.3</priority></url>
+<url><loc>https://omer-poyraz.github.io/muhasip/araclar/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+<url><loc>https://omer-poyraz.github.io/muhasip/rehber/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+<url><loc>https://omer-poyraz.github.io/muhasip/araclar/kdv-hesaplama.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+<url><loc>https://omer-poyraz.github.io/muhasip/araclar/gecikme-zammi-hesaplama.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+<url><loc>https://omer-poyraz.github.io/muhasip/araclar/kidem-tazminati-hesaplama.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+<url><loc>https://omer-poyraz.github.io/muhasip/araclar/ucret-damga-vergisi.html</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
+<url><loc>https://omer-poyraz.github.io/muhasip/rehber/kkeg-nedir.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+<url><loc>https://omer-poyraz.github.io/muhasip/rehber/fis-okuma-yapay-zeka.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+<url><loc>https://omer-poyraz.github.io/muhasip/rehber/muhasebe-programina-aktarim.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+<url><loc>https://omer-poyraz.github.io/muhasip/rehber/smmm-veri-guvenligi-yedekleme.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+<url><loc>https://omer-poyraz.github.io/muhasip/rehber/gecikme-zammi-nasil-hesaplanir.html</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+</urlset>
