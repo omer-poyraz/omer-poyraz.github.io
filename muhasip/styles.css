@@ -70,3 +70,8 @@ footer{background:var(--navy);color:#cbd5e1;padding:36px 0;font-size:14px}footer
 .rates{width:100%;border-collapse:collapse;margin:12px 0}.rates th,.rates td{padding:10px 12px;border-bottom:1px solid var(--bd);text-align:left;font-size:15px}.rates th{font-weight:500;color:var(--mut)}.rates td{font-weight:600;color:var(--navy)}
 .cta-box{margin-top:40px}.cta-box .btn{margin:4px 6px 4px 0}
 @media(max-width:720px){.nav nav a:not(.btn){display:none}}
+
+.vtabs{display:flex;gap:8px;justify-content:center;margin:0 0 16px;flex-wrap:wrap}
+.vtabs button{font:inherit;font-weight:600;padding:10px 18px;border-radius:999px;border:1.5px solid #0b2545;background:transparent;color:#0b2545;cursor:pointer}
+.vtabs button.on{background:#0b2545;color:#fff}
+.vp{width:100%;aspect-ratio:16/9;border-radius:16px;background:#000;box-shadow:0 10px 40px rgba(11,37,69,.25)}
