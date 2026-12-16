@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://omer-poyraz.github.io/muhasip/sitemap.xml
+Sitemap: https://omer-poyraz.github.io/invoicepro/sitemap.xml
